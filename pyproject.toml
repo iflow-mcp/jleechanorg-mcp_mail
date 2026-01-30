@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "mcp_mail"
+name = "iflow-mcp_jleechanorg-mcp_mail"
 version = "0.1.17"
 description = "Coordinated multi-agent messaging and coordination MCP server."
 readme = "README.md"
@@ -59,6 +59,10 @@ dependencies = [
   "pytest-asyncio>=0.23.8",
   "ruff>=0.14.1",
 ]
+
+[project.scripts]
+mcp_agent_mail = "mcp_agent_mail.http:main"
+mcp_agent_mail_stdio = "mcp_agent_mail.stdio:main"
 
 [project.optional-dependencies]
 dev = [
@@ -132,7 +136,7 @@ combine-as-imports = true
 [tool.isort]
 profile = "black"
 known_first_party = ["mcp_agent_mail"]
-combine_as_imports = true
+combine-as-imports = true
 line_length = 120
 
 [tool.mypy]
